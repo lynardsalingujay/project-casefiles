@@ -64,10 +64,11 @@ export const projects: Project[] = [
   },
   {
     title: "SkyGuyver",
-    status: "In progress",
+    status: "Shipped",
     description:
-      "An AI automation platform, primarily built as a vehicle for learning n8n workflows and applied AI/LLM concepts.",
-    stack: ["n8n", "AI/LLM", "Automation"],
+      "Helping Kiwi small businesses thrive with technology. Practical websites and smarter digital tools to help New Zealand small businesses build their online presence and take the next step with confidence.",
+    stack: ["n8n", "Supabase", "TypeScript", "AI/LLM"],
+    demoHref: "https://skyguyver.com",
   },
   {
     title: "Shellingford",
